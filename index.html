@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClarityDocs - Finie l'angoisse des petits caractères</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&family=Poppins:wght@500;600;700&display=swap');
+        .font-poppins { font-family: 'Poppins', sans-serif; }
+        .font-opensans { font-family: 'Open Sans', sans-serif; }
+        
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'confiance': '#2563EB',
+                        'securite': '#059669',
+                        'anthracite': '#374151',
+                        'gris-clair': '#F8FAFC',
+                    }
+                }
+            }
+        }
+    </style>
+</head>
+<body class="font-opensans text-anthracite">
+
+    <!-- Header Hero Section -->
+    <header class="bg-gradient-to-r from-confiance to-blue-300 py-20 lg:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <h1 class="font-poppins text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-4">
+                    Finie l'angoisse des petits caractères
+                </h1>
+                <p class="text-xl text-white/90 mb-8">
+                    Vos contrats analysés et expliqués en langage simple par IA en 30 secondes.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="bg-securite hover:bg-green-700 text-white font-poppins font-semibold py-3 px-8 rounded-lg shadow-xl transition duration-300">
+                        Analyser mon contrat gratuitement
+                    </button>
+                    <a href="#" class="text-white hover:text-white/80 transition duration-300 self-center font-semibold">
+                        Voir la démo →
+                    </a>
+                </div>
+                <div class="mt-8 pt-4 border-t border-white/30 flex flex-wrap gap-4 text-sm text-white/80">
+                    <span>✅ 100% conforme RGPD</span>
+                    <span>🔒 Analyse sécurisée</span>
+                    <span>⭐ Déjà 500+ contrats analysés</span>
+                </div>
+            </div>
+            <div class="hidden lg:block">
+                <div class="bg-white/10 rounded-xl p-6 h-64 flex items-center justify-center text-white/70 font-poppins font-medium">
+                    [Image de l'IA stylisée analysant un document]
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-poppins text-3xl font-semibold text-center mb-12">Pourquoi choisir ClarityDocs ?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 bg-gris-clair rounded-lg shadow-md text-center">
+                    <span class="text-4xl text-securite mb-4 block">💰</span>
+                    <h3 class="font-poppins text-xl font-semibold mb-2">Économisez 300€/an en moyenne</h3>
+                    <p class="text-gray-600">Évitez les pénalités cachées et les mauvaises surprises.</p>
+                </div>
+                <div class="p-6 bg-gris-clair rounded-lg shadow-md text-center">
+                    <span class="text-4xl text-securite mb-4 block">⏱️</span>
+                    <h3 class="font-poppins text-xl font-semibold mb-2">Gagnez 5h de temps/mois</h3>
+                    <p class="text-gray-600">Ne perdez plus des heures à décrypter le jargon juridique.</p>
+                </div>
+                <div class="p-6 bg-gris-clair rounded-lg shadow-md text-center">
+                    <span class="text-4xl text-securite mb-4 block">🛡️</span>
+                    <h3 class="font-poppins text-xl font-semibold mb-2">Signez en toute sérénité</h3>
+                    <p class="text-gray-600">Comprenez exactement ce que vous signez.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documents Section -->
+    <section class="py-16 bg-gris-clair">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-poppins text-3xl font-semibold text-center mb-12">Nous analysons tous vos documents clés</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <p class="text-3xl mb-3">🏠</p>
+                    <h4 class="font-poppins font-medium text-lg mb-1 text-confiance">Assurance</h4>
+                    <p class="text-sm text-gray-600">Décryptez vos garanties réelles</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <p class="text-3xl mb-3">💳</p>
+                    <h4 class="font-poppins font-medium text-lg mb-1 text-confiance">Banque</h4>
+                    <p class="text-sm text-gray-600">Comprenez vos frais cachés</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <p class="text-3xl mb-3">💼</p>
+                    <h4 class="font-poppins font-medium text-lg mb-1 text-confiance">Freelance</h4>
+                    <p class="text-sm text-gray-600">Protégez vos droits d'indépendant</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <p class="text-3xl mb-3">📱</p>
+                    <h4 class="font-poppins font-medium text-lg mb-1 text-confiance">Mobile</h4>
+                    <p class="text-sm text-gray-600">Maîtrisez vos engagements</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-anthracite py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white/70 text-sm">
+            <p>&copy; 2025 ClarityDocs. Tous droits réservés. | <a href="#" class="hover:text-white">Mentions Légales</a> | <a href="#" class="hover:text-white">Contact</a></p>
+        </div>
+    </footer>
+
+</body>
+                      </html>
